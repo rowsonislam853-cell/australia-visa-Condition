@@ -1,0 +1,1 @@
+define(["lib/dojo/has"],function(e){"use strict";return e});

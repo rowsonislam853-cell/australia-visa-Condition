@@ -1,0 +1,1 @@
+define(["wc/timers"],function(i){"use strict";return function(n,e){function t(){var e,t;(e=document.getElementById(n))&&(t=e.parentNode)&&t.removeChild(e)}n&&(e||0===e?i.setTimeout(t,e||0):t())}});

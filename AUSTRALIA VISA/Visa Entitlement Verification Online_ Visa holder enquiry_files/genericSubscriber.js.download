@@ -1,0 +1,1 @@
+define(["wc/dom/initialise","wc/ui/ajax/processResponse"],function(e,t){"use strict";return e.register(new function(){function e(e,t){var i,n="aria-live",r=e.getAttribute(n);r&&(t.getElementById?i=t.getElementById(e.id):t.querySelector&&(i=t.querySelector("#"+e.id)),i)&&i.setAttribute(n,r)}this.postInit=function(){t.subscribe(e)}})});
